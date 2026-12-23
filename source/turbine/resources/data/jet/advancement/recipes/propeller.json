@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_harness": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "#minecraft:harnesses" }] }
+    },
+    "has_fire_charge": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "minecraft:fire_charge" }] }
+    }
+  },
+  "requirements": [["has_harness", "has_fire_charge"]],
+  "rewards": { "recipes": ["jet:propeller"] }
+}

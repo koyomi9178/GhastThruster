@@ -1,0 +1,11 @@
+{
+ "type":"minecraft:crafting_shaped","category":"equipment",
+ "pattern":[" C ","BHB"," F "],
+ "key":{"C":"minecraft:copper_ingot","B":"minecraft:blaze_rod","H":"minecraft:red_harness","F":"minecraft:fire_charge"},
+ "result":{"id":"minecraft:red_harness","components":{
+ "minecraft:custom_data":{"jet_steam":1,"jet_ticks":0},
+ "minecraft:enchantment_glint_override":true,
+ "minecraft:lore":[{"text":"手持熔炉燃料右键乐魂加料 · 空手潜行右键查看余量","color":"gold","italic":false},{"text":"燃料耗尽时恢复普通飞行","color":"gray","italic":false}],
+ "minecraft:item_name":{"text":"乐魂推进器 · 蒸汽型","color":"aqua"}
+ }}
+}

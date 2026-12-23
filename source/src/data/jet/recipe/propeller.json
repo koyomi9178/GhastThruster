@@ -1,0 +1,13 @@
+{
+ "type":"minecraft:crafting_shaped","category":"equipment",
+ "pattern":[" C ","BHB"," F "],
+ "key":{"C":"minecraft:copper_ingot","B":"minecraft:blaze_rod","H":"minecraft:red_harness","F":"minecraft:fire_charge"},
+ "result":{"id":"minecraft:red_harness","components":{
+ "minecraft:enchantment_glint_override":true,
+ "minecraft:lore":[{"text":"骑乘时直线飞行速度约为原来的两倍","color":"gold","italic":false},{"text":"用剪刀拆卸 · 无需燃料","color":"gray","italic":false}],
+ "minecraft:item_name":{"text":"乐魂推进器","color":"aqua"},
+ "minecraft:attribute_modifiers":[{"id":"jet:thrust","type":"minecraft:flying_speed","amount":0.41421356237,"operation":"add_multiplied_total","slot":"body"}]
+ }}
+}
+
+

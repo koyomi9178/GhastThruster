@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "jet.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "SteamMixin",
+    "RopeClimbMixin",
+    "SlingEntityMixin",
+    "SlingUseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "TurbineRendererMixin",
+    "TurbineStateMixin",
+    "RopePlayerMixin"
+  ]
+}
